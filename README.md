@@ -1,0 +1,1 @@
+# CUDA_Mandelbrot-PP2026.2
